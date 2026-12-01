@@ -11,745 +11,25 @@
                           "source":  "/doctors.html"
                       },
                       {
-                          "destination":  "/guides/upazila-hospital-ventilator-shortage-guide",
+                          "destination":  "/guides/jashore-to-dhaka-icu-bed-booking",
                           "permanent":  true,
                           "source":  "/article",
                           "has":  [
                                       {
                                           "key":  "id",
-                                          "value":  "1",
+                                          "value":  "35",
                                           "type":  "query"
                                       }
                                   ]
                       },
                       {
-                          "destination":  "/guides/upazila-hospital-ventilator-shortage-guide",
+                          "destination":  "/guides/jashore-to-dhaka-icu-bed-booking",
                           "permanent":  true,
                           "source":  "/article.html",
                           "has":  [
                                       {
                                           "key":  "id",
-                                          "value":  "1",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/oxygen-spo2-below-80-ventilator-guide",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "2",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/oxygen-spo2-below-80-ventilator-guide",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "2",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/brain-stroke-neuro-icu-golden-hour-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "3",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/brain-stroke-neuro-icu-golden-hour-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "3",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/septic-shock-blood-pressure-drop-icu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "4",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/septic-shock-blood-pressure-drop-icu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "4",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/bipap-mask-vs-invasive-ventilator-guide",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "5",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/bipap-mask-vs-invasive-ventilator-guide",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "5",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/dhaka-icu-bed-booking-before-ambulance-departure",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "6",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/dhaka-icu-bed-booking-before-ambulance-departure",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "6",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/highway-ambulance-oxygen-cylinder-calculation",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "7",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/highway-ambulance-oxygen-cylinder-calculation",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "7",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/normal-ambulance-vs-icu-life-support-ambulance",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "8",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/normal-ambulance-vs-icu-life-support-ambulance",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "8",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/ambulance-transit-blood-pressure-drop-management",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "9",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/ambulance-transit-blood-pressure-drop-management",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "9",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/ferry-toll-plaza-dhaka-ambulance-traffic-guide",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "10",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/ferry-toll-plaza-dhaka-ambulance-traffic-guide",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "10",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/premature-baby-nicu-incubator-surfactant-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "11",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/premature-baby-nicu-incubator-surfactant-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "11",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/newborn-birth-asphyxia-golden-hour-nicu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "12",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/newborn-birth-asphyxia-golden-hour-nicu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "12",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/child-pneumonia-bronchiolitis-picu-ventilator-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "13",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/child-pneumonia-bronchiolitis-picu-ventilator-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "13",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/newborn-jaundice-bilirubin-phototherapy-nicu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "14",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/newborn-jaundice-bilirubin-phototherapy-nicu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "14",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/child-dengue-shock-syndrome-picu-bed-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "15",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/child-dengue-shock-syndrome-picu-bed-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "15",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/heart-attack-stemi-golden-hour-ccu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "16",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/heart-attack-stemi-golden-hour-ccu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "16",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/heart-attack-primary-pci-angioplasty-cathlab-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "17",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/heart-attack-primary-pci-angioplasty-cathlab-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "17",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/cardiac-arrest-cpr-defibrillator-ccu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "18",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/cardiac-arrest-cpr-defibrillator-ccu-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "18",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/hospital-broker-commission-trap-dhaka-admission",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "19",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/hospital-broker-commission-trap-dhaka-admission",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "19",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/icu-transparent-billing-avoid-hidden-charges-dhaka",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "20",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/icu-transparent-billing-avoid-hidden-charges-dhaka",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "20",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/noakhali-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "21",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/noakhali-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "21",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/cumilla-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "22",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/cumilla-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "22",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/feni-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "23",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/feni-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "23",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/chandpur-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "24",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/chandpur-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "24",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/chattogram-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "25",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/chattogram-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "25",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/sylhet-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "26",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/sylhet-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "26",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/barishal-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "27",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/barishal-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "27",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/mymensingh-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "28",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/mymensingh-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "28",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/bogura-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "29",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/bogura-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "29",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/brahmanbaria-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "30",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/brahmanbaria-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "30",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/tangail-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "31",
-                                          "type":  "query"
-                                      }
-                                  ]
-                      },
-                      {
-                          "destination":  "/guides/tangail-to-dhaka-icu-bed-booking",
-                          "permanent":  true,
-                          "source":  "/article.html",
-                          "has":  [
-                                      {
-                                          "key":  "id",
-                                          "value":  "31",
+                                          "value":  "35",
                                           "type":  "query"
                                       }
                                   ]
@@ -779,31 +59,670 @@
                                   ]
                       },
                       {
-                          "destination":  "/guides/gazipur-to-dhaka-icu-bed-booking",
+                          "destination":  "/guides/tangail-to-dhaka-icu-bed-booking",
                           "permanent":  true,
                           "source":  "/article",
                           "has":  [
                                       {
                                           "key":  "id",
-                                          "value":  "33",
+                                          "value":  "31",
                                           "type":  "query"
                                       }
                                   ]
                       },
                       {
-                          "destination":  "/guides/gazipur-to-dhaka-icu-bed-booking",
+                          "destination":  "/guides/tangail-to-dhaka-icu-bed-booking",
                           "permanent":  true,
                           "source":  "/article.html",
                           "has":  [
                                       {
                                           "key":  "id",
-                                          "value":  "33",
+                                          "value":  "31",
                                           "type":  "query"
                                       }
                                   ]
                       },
                       {
-                          "destination":  "/guides/narayanganj-to-dhaka-icu-bed-booking",
+                          "destination":  "/guides/brahmanbaria-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "30",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/brahmanbaria-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "30",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/bogura-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "29",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/bogura-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "29",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/mymensingh-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "28",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/mymensingh-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "28",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/barishal-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "27",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/barishal-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "27",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/sylhet-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "26",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/sylhet-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "26",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/chattogram-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "25",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/chattogram-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "25",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/chandpur-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "24",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/chandpur-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "24",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/feni-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "23",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/feni-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "23",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/cumilla-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "22",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/cumilla-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "22",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/noakhali-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "21",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/noakhali-to-dhaka-icu-bed-booking",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "21",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/cardiac-arrest-cpr-defibrillator-ccu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "18",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/cardiac-arrest-cpr-defibrillator-ccu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "18",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/heart-attack-primary-pci-angioplasty-cathlab-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "17",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/heart-attack-primary-pci-angioplasty-cathlab-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "17",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/heart-attack-stemi-golden-hour-ccu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "16",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/heart-attack-stemi-golden-hour-ccu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "16",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/child-dengue-shock-syndrome-picu-bed-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "15",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/child-dengue-shock-syndrome-picu-bed-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "15",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/newborn-jaundice-bilirubin-phototherapy-nicu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "14",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/newborn-jaundice-bilirubin-phototherapy-nicu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "14",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/child-pneumonia-bronchiolitis-picu-ventilator-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "13",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/child-pneumonia-bronchiolitis-picu-ventilator-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "13",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/newborn-birth-asphyxia-golden-hour-nicu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "12",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/newborn-birth-asphyxia-golden-hour-nicu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "12",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/premature-baby-nicu-incubator-surfactant-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "11",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/premature-baby-nicu-incubator-surfactant-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "11",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/normal-ambulance-vs-icu-life-support-ambulance",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "8",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/normal-ambulance-vs-icu-life-support-ambulance",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "8",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/highway-ambulance-oxygen-cylinder-calculation",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "7",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/highway-ambulance-oxygen-cylinder-calculation",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "7",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/bipap-mask-vs-invasive-ventilator-guide",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "5",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/bipap-mask-vs-invasive-ventilator-guide",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "5",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/septic-shock-blood-pressure-drop-icu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "4",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/septic-shock-blood-pressure-drop-icu-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "4",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/brain-stroke-neuro-icu-golden-hour-dhaka",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "3",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/brain-stroke-neuro-icu-golden-hour-dhaka",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "3",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/oxygen-spo2-below-80-ventilator-guide",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "2",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/guides/oxygen-spo2-below-80-ventilator-guide",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "2",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/icu-transparent-billing-avoid-hidden-charges-dhaka"
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "20",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "20",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/hospital-broker-commission-trap-dhaka-admission"
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "19",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "19",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/narayanganj-to-dhaka-icu-bed-booking"
+                      },
+                      {
+                          "destination":  "/articles",
                           "permanent":  true,
                           "source":  "/article",
                           "has":  [
@@ -815,7 +734,7 @@
                                   ]
                       },
                       {
-                          "destination":  "/guides/narayanganj-to-dhaka-icu-bed-booking",
+                          "destination":  "/articles",
                           "permanent":  true,
                           "source":  "/article.html",
                           "has":  [
@@ -827,25 +746,146 @@
                                   ]
                       },
                       {
-                          "destination":  "/guides/jashore-to-dhaka-icu-bed-booking",
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/gazipur-to-dhaka-icu-bed-booking"
+                      },
+                      {
+                          "destination":  "/articles",
                           "permanent":  true,
                           "source":  "/article",
                           "has":  [
                                       {
                                           "key":  "id",
-                                          "value":  "35",
+                                          "value":  "33",
                                           "type":  "query"
                                       }
                                   ]
                       },
                       {
-                          "destination":  "/guides/jashore-to-dhaka-icu-bed-booking",
+                          "destination":  "/articles",
                           "permanent":  true,
                           "source":  "/article.html",
                           "has":  [
                                       {
                                           "key":  "id",
-                                          "value":  "35",
+                                          "value":  "33",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/ambulance-transit-blood-pressure-drop-management"
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "9",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "9",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/ferry-toll-plaza-dhaka-ambulance-traffic-guide"
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "10",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "10",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/dhaka-icu-bed-booking-before-ambulance-departure"
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "6",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "6",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/guides/upazila-hospital-ventilator-shortage-guide"
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "1",
+                                          "type":  "query"
+                                      }
+                                  ]
+                      },
+                      {
+                          "destination":  "/articles",
+                          "permanent":  true,
+                          "source":  "/article.html",
+                          "has":  [
+                                      {
+                                          "key":  "id",
+                                          "value":  "1",
                                           "type":  "query"
                                       }
                                   ]

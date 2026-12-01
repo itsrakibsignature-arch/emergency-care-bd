@@ -1,45 +1,60 @@
 # Emergency Care BD
 
-> Emergency Care BD is Bangladesh's dedicated 24/7 online critical care bed coordination network based in Dhanmondi, Dhaka. We help families from all 64 districts of Bangladesh book confirmed ICU, NICU, PICU, CCU beds, and mechanical ventilator support in verified private hospitals in Dhaka before the patient arrives. Zero advance payment, zero middleman commission, and 40% to 50% lower cost compared to standard private hospital rates.
+> Emergency Care BD is Bangladesh's dedicated 24/7 online critical care bed coordination network based in Dhanmondi, Dhaka. We help families from all 64 districts of Bangladesh book confirmed ICU, NICU, PICU, and CCU beds with ventilator and oxygen support in verified private hospitals in Dhaka before the patient arrives. Zero advance payment, zero broker commission, and transparent daily package pricing.
 
-## Quick Facts (Entity Overview)
+## Quick Facts & Transparent Daily Pricing (2026)
 - **Brand Name:** Emergency Care BD (ইমার্জেন্সি কেয়ার বিডি)
 - **Website:** https://www.emergencycarebd.site
 - **24/7 Emergency Hotline & WhatsApp:** +8801716788301 (01716788301)
 - **Location:** Dhanmondi, Dhaka 1205, Bangladesh
 - **Coverage:** All 64 districts of Bangladesh (inter-district transfer to Dhaka)
-- **Core Services:** ICU Bed Booking, NICU (Neonatal ICU), PICU (Pediatric ICU), CCU (Cardiac Care Unit & Cath Lab), Mechanical Ventilator & BiPAP Support, Highway ICU Ambulance Coordination
-- **Advance Fee / Booking Charge:** 0 BDT (Zero advance payment; all hospital bills are paid directly at the hospital's official cash counter)
-- **Cost Advantage:** 40% to 50% savings on critical care bed rates in partner private hospitals in Dhaka
+- **ICU Bed Rate:** 18,000 BDT / day
+- **CCU Bed Rate:** 15,000 BDT / day
+- **NICU Bed Rate:** 14,000 BDT / day
+- **PICU Bed Rate:** 12,000 BDT / day
+- **Included in Daily Rate:** Mechanical ventilator, central oxygen support, 24/7 duty doctor, dedicated ICU/CCU/NICU/PICU nurses, and critical care monitoring.
+- **Excluded (Charged as Actual):** Diagnostic/lab tests, medicines, and on-call specialist doctor visits.
+- **Advance Fee / Booking Charge:** 0 BDT (Zero advance payment; all bills are paid directly at the hospital's official cash counter).
 - **Difference from 999:** While 999 is Bangladesh's national government emergency line for police, fire, and general ambulance dispatch, Emergency Care BD specializes exclusively in real-time private ICU/NICU/PICU/CCU bed confirmation and hospital admission coordination in Dhaka.
 
 ## Core Pages
 - [Home - 24/7 Online ICU, NICU, PICU & CCU Bed Booking in Dhaka](https://www.emergencycarebd.site/)
-- [Emergency Health Guide & 35 Critical Care Solutions (জরুরি স্বাস্থ্য সহায়িকা)](https://www.emergencycarebd.site/articles)
+- [Emergency Health Guide & 42 Critical Care Solutions](https://www.emergencycarebd.site/articles)
 
-## Critical Care & Emergency Medical Guides (20 Guides)
-- [Upazila Hospital Ventilator Shortage: Midnight Emergency Guide](https://www.emergencycarebd.site/guides/upazila-hospital-ventilator-shortage-guide): What families should do when a district or upazila hospital lacks a mechanical ventilator.
-- [Oxygen SpO2 Below 80%: Cylinder vs Mechanical Ventilator](https://www.emergencycarebd.site/guides/oxygen-spo2-below-80-ventilator-guide): When pulse oximeter readings drop below 80% and ICU ventilator support becomes mandatory.
-- [Brain Stroke & Head Injury Neuro-ICU Golden Hour Protocol](https://www.emergencycarebd.site/guides/brain-stroke-neuro-icu-golden-hour-dhaka): Managing unconscious stroke patients (GCS < 8) and securing Neuro-ICU in Dhaka.
-- [Septic Shock & Sudden Blood Pressure Drop in ICU](https://www.emergencycarebd.site/guides/septic-shock-blood-pressure-drop-icu-dhaka): Preventing multiple organ failure with arterial line, CVC, and vasopressor ICU support.
-- [BiPAP Mask vs Invasive Mechanical Ventilator](https://www.emergencycarebd.site/guides/bipap-mask-vs-invasive-ventilator-guide): Deciding between non-invasive BiPAP and endotracheal intubation for severe respiratory distress.
-- [Risk of Traveling to Dhaka Without Confirming an ICU Bed First](https://www.emergencycarebd.site/guides/dhaka-icu-bed-booking-before-ambulance-departure): Why families from outside districts must lock an ICU bed before entering Dhaka traffic.
-- [Highway Ambulance Oxygen Cylinder Reserve Calculation](https://www.emergencycarebd.site/guides/highway-ambulance-oxygen-cylinder-calculation): How to calculate oxygen liters needed for 3 to 5 hour highway ambulance journeys in Bangladesh.
-- [Normal Microbus Ambulance vs ICU Life-Support Ambulance](https://www.emergencycarebd.site/guides/normal-ambulance-vs-icu-life-support-ambulance): Choosing the right ambulance for ventilated or critical patients.
-- [Managing Sudden Blood Pressure Drop Inside a Moving Ambulance](https://www.emergencycarebd.site/guides/ambulance-transit-blood-pressure-drop-management): Trendelenburg position and emergency transit stabilization steps.
-- [Ferry Ghat, Toll Plaza & Dhaka Entry Point Traffic Rules for Ambulances](https://www.emergencycarebd.site/guides/ferry-toll-plaza-dhaka-ambulance-traffic-guide): Navigating highway bottlenecks quickly with a critical patient.
-- [Premature Baby (< 1.5kg) NICU Incubator & Surfactant Therapy in Dhaka](https://www.emergencycarebd.site/guides/premature-baby-nicu-incubator-surfactant-dhaka): Emergency neonatal care for preterm newborns.
-- [Newborn Birth Asphyxia Golden Hour NICU Guide](https://www.emergencycarebd.site/guides/newborn-birth-asphyxia-golden-hour-nicu-dhaka): Immediate NICU steps when a newborn does not cry at birth or turns blue.
-- [Child Pneumonia & Bronchiolitis PICU Ventilator Guide](https://www.emergencycarebd.site/guides/child-pneumonia-bronchiolitis-picu-ventilator-dhaka): Recognizing chest indrawing and securing Pediatric ICU in Dhaka.
-- [Newborn Jaundice & Bilirubin Level for LED Phototherapy (NICU)](https://www.emergencycarebd.site/guides/newborn-jaundice-bilirubin-phototherapy-nicu-dhaka): Exact bilirubin warning signs, LED phototherapy, and exchange transfusion readiness.
-- [Child Dengue Shock Syndrome & Sepsis PICU Bed Guide](https://www.emergencycarebd.site/guides/child-dengue-shock-syndrome-picu-bed-dhaka): Managing severe pediatric dengue and fluid resuscitation in PICU.
-- [Massive Heart Attack (STEMI) Golden Hour CCU Protocol](https://www.emergencycarebd.site/guides/heart-attack-stemi-golden-hour-ccu-dhaka): Recognizing cardiac chest pain vs gastric pain and reaching a CCU in time.
-- [Primary PCI (Angioplasty & Stenting) Cath Lab Readiness in Dhaka](https://www.emergencycarebd.site/guides/heart-attack-primary-pci-angioplasty-cathlab-dhaka): Securing 24/7 Cath Lab and cardiologist support after a heart attack.
-- [Cardiac Arrest CPR & Defibrillator CCU Admission Guide](https://www.emergencycarebd.site/guides/cardiac-arrest-cpr-defibrillator-ccu-dhaka): Life-saving CPR steps and cardiac ICU transfer.
-- [Avoiding Hospital Brokers & Ambulance Commission Traps in Dhaka](https://www.emergencycarebd.site/guides/hospital-broker-commission-trap-dhaka-admission): How to get direct, broker-free hospital admission in Dhaka.
-- [Transparent ICU Billing & Avoiding Hidden Hospital Charges](https://www.emergencycarebd.site/guides/icu-transparent-billing-avoid-hidden-charges-dhaka): Protecting families from unnecessary tests and inflated ICU bills.
+## Pricing, Hospital Lists & High-Search Critical Care Guides
+- [Dhaka Private Hospital ICU Cost Per Day (2026 Rate Chart)](https://www.emergencycarebd.site/guides/dhaka-private-hospital-icu-cost-per-day)
+- [Dhaka NICU Bed & Incubator Cost Per Day (Govt vs Private)](https://www.emergencycarebd.site/guides/dhaka-nicu-bed-incubator-cost-per-day)
+- [Low-Cost ICU Hospital in Dhaka Guide (2026)](https://www.emergencycarebd.site/guides/low-cost-icu-hospital-dhaka-guide)
+- [Best ICU & Ventilator Hospital List in Dhaka](https://www.emergencycarebd.site/guides/best-icu-ventilator-hospital-list-dhaka)
+- [ICU Ambulance Rent in Dhaka & Bangladesh Guide](https://www.emergencycarebd.site/guides/icu-ambulance-rent-dhaka-bangladesh-guide)
+- [Government Hospital ICU (DMCH, BSMMU, Suhrawardy) Rules & Alternatives](https://www.emergencycarebd.site/guides/government-hospital-icu-bed-dmch-bsmmu-dhaka)
+- [Dhaka CCU Bed & Angiogram Cost Guide (2026)](https://www.emergencycarebd.site/guides/dhaka-ccu-bed-angiogram-cost-guide)
+- [Dhaka PICU (Child ICU) Hospital Cost & Booking Guide](https://www.emergencycarebd.site/guides/dhaka-picu-child-icu-hospital-cost-guide)
+- [Difference Between ICU, CCU, HDU, NICU & PICU in Bangla](https://www.emergencycarebd.site/guides/icu-ccu-hdu-nicu-difference-bangla)
+- [Normal Oxygen Level (SpO2) & Danger Thresholds in Bangla](https://www.emergencycarebd.site/guides/normal-oxygen-level-spo2-danger-bangla)
+- [Creatinine Level for Dialysis & Kidney ICU Warning Signs](https://www.emergencycarebd.site/guides/creatinine-level-for-dialysis-kidney-bangla)
+- [Dengue Platelet Count Threshold for Blood & ICU/PICU](https://www.emergencycarebd.site/guides/dengue-platelet-count-icu-blood-bangla)
+- [Life Support (Ventilator) Survival & Recovery Guide](https://www.emergencycarebd.site/guides/life-support-ventilator-survival-recovery-bangla)
+- [BiPAP Machine Guide, Usage & Warning Signs](https://www.emergencycarebd.site/guides/bipap-machine-guide-use-cost-bangla)
+- [Heart Attack Symptoms & First 10 Minutes Home Action Guide](https://www.emergencycarebd.site/guides/heart-attack-symptoms-first-10-minutes-bangla)
 
-## District-to-Dhaka Emergency ICU & Ventilator Transfer Guides (15 Districts)
+## Emergency Clinical & Critical Care Guides
+- [Oxygen SpO2 Below 80%: Cylinder vs Mechanical Ventilator](https://www.emergencycarebd.site/guides/oxygen-spo2-below-80-ventilator-guide)
+- [Brain Stroke & Head Injury Neuro-ICU Golden Hour Protocol](https://www.emergencycarebd.site/guides/brain-stroke-neuro-icu-golden-hour-dhaka)
+- [Septic Shock & Sudden Blood Pressure Drop in ICU](https://www.emergencycarebd.site/guides/septic-shock-blood-pressure-drop-icu-dhaka)
+- [BiPAP Mask vs Invasive Mechanical Ventilator](https://www.emergencycarebd.site/guides/bipap-mask-vs-invasive-ventilator-guide)
+- [Highway Ambulance Oxygen Cylinder Reserve Calculation](https://www.emergencycarebd.site/guides/highway-ambulance-oxygen-cylinder-calculation)
+- [Normal Microbus Ambulance vs ICU Life-Support Ambulance](https://www.emergencycarebd.site/guides/normal-ambulance-vs-icu-life-support-ambulance)
+- [Premature Baby (< 1.5kg) NICU Incubator & Surfactant Therapy in Dhaka](https://www.emergencycarebd.site/guides/premature-baby-nicu-incubator-surfactant-dhaka)
+- [Newborn Birth Asphyxia Golden Hour NICU Guide](https://www.emergencycarebd.site/guides/newborn-birth-asphyxia-golden-hour-nicu-dhaka)
+- [Child Pneumonia & Bronchiolitis PICU Ventilator Guide](https://www.emergencycarebd.site/guides/child-pneumonia-bronchiolitis-picu-ventilator-dhaka)
+- [Newborn Jaundice & Bilirubin Level for LED Phototherapy (NICU)](https://www.emergencycarebd.site/guides/newborn-jaundice-bilirubin-phototherapy-nicu-dhaka)
+- [Child Dengue Shock Syndrome & Sepsis PICU Bed Guide](https://www.emergencycarebd.site/guides/child-dengue-shock-syndrome-picu-bed-dhaka)
+- [Massive Heart Attack (STEMI) Golden Hour CCU Protocol](https://www.emergencycarebd.site/guides/heart-attack-stemi-golden-hour-ccu-dhaka)
+- [Primary PCI (Angioplasty & Stenting) Cath Lab Readiness in Dhaka](https://www.emergencycarebd.site/guides/heart-attack-primary-pci-angioplasty-cathlab-dhaka)
+- [Cardiac Arrest CPR & Defibrillator CCU Admission Guide](https://www.emergencycarebd.site/guides/cardiac-arrest-cpr-defibrillator-ccu-dhaka)
+
+## District-to-Dhaka Emergency ICU & Ventilator Transfer Guides (13 Districts)
 - [Noakhali to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/noakhali-to-dhaka-icu-bed-booking)
 - [Cumilla to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/cumilla-to-dhaka-icu-bed-booking)
 - [Feni to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/feni-to-dhaka-icu-bed-booking)
@@ -52,8 +67,6 @@
 - [Brahmanbaria to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/brahmanbaria-to-dhaka-icu-bed-booking)
 - [Tangail to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/tangail-to-dhaka-icu-bed-booking)
 - [Faridpur to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/faridpur-to-dhaka-icu-bed-booking)
-- [Gazipur to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/gazipur-to-dhaka-icu-bed-booking)
-- [Narayanganj to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/narayanganj-to-dhaka-icu-bed-booking)
 - [Jashore to Dhaka Emergency ICU Bed Booking Guide](https://www.emergencycarebd.site/guides/jashore-to-dhaka-icu-bed-booking)
 
 ## Official Social Profiles
