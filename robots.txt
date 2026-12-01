@@ -39,3 +39,5 @@ User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://www.emergencycarebd.site/sitemap.xml
+# AI / LLM Context Directory
+# https://www.emergencycarebd.site/llms.txt
