@@ -762,42 +762,28 @@
     let activeDept = "all";
     let intlOnly = false;
 
-    // Extract prestigious international credentials (London, UK, USA, Singapore, WHO, etc.)
+    // Extract prestigious international credentials in plain, high-trust Bengali
     function getInternationalBadges(doc) {
       const d = doc.degrees || "";
       const badges = [];
       if (d.includes("লন্ডন")) {
-        if (d.includes("এফআরএসটিএমএইচ")) badges.push("London, UK • FRSTMH");
-        else if (d.includes("এফআরএসএইচ")) badges.push("London, UK • FRSH");
-        else badges.push("London, UK Trained");
+        badges.push("লন্ডন (UK) থেকে উচ্চতর ডিগ্রি");
+      } else if (d.includes("এডিনবার্গ") || d.includes("ইউকে")) {
+        badges.push("যুক্তরাজ্য (UK) থেকে উচ্চতর ডিগ্রি");
       }
-      if (d.includes("এডিনবার্গ")) {
-        if (d.includes("এফআরসিএস")) badges.push("UK (Edinburgh) • FRCS");
-        else if (d.includes("এফআরসিপি")) badges.push("UK (Edinburgh) • FRCP");
-        else badges.push("UK (Edinburgh)");
-      }
-      if (d.includes("ইউকে") && !d.includes("লন্ডন")) {
-        if (d.includes("সিসিডি (ইউকে)")) badges.push("UK Trained • CCD");
-        else badges.push("UK Fellow");
-      }
-      if (d.includes("আমেরিকা") || d.includes("ইউএসএ") || d.includes("যুক্তরাষ্ট্র") || d.includes("এফএসসিএআই")) {
-        if (d.includes("পিএইচডি (যুক্তরাষ্ট্র)")) badges.push("USA • PhD");
-        else if (d.includes("এফএসিপি")) badges.push("USA • FACP");
-        else if (d.includes("এমএসিপি")) badges.push("USA • MACP");
-        else if (d.includes("এফএসিএস")) badges.push("USA • FACS");
-        else if (d.includes("এফআইসিএস")) badges.push("USA • FICS");
-        else if (d.includes("এফএসসিএআই")) badges.push("USA • FSCAI");
-        else if (d.includes("এসিপিসি")) badges.push("USA • ACPC");
-        else badges.push("USA Trained");
+      if (d.includes("পিএইচডি (যুক্তরাষ্ট্র)")) {
+        badges.push("আমেরিকা (USA) থেকে পিএইচডি (PhD)");
+      } else if (d.includes("আমেরিকা") || d.includes("ইউএসএ") || d.includes("যুক্তরাষ্ট্র") || d.includes("এফএসসিএআই")) {
+        badges.push("আমেরিকা (USA) থেকে উচ্চতর ডিগ্রি");
       }
       if (d.includes("ডব্লিউএইচও ফেলো")) {
-        badges.push("WHO Fellow");
+        badges.push("বিশ্ব স্বাস্থ্য সংস্থা (WHO) থেকে প্রশিক্ষিত");
       }
       if (d.includes("সিঙ্গাপুর")) {
-        badges.push("Singapore Trained");
+        badges.push("সিঙ্গাপুর থেকে উচ্চতর প্রশিক্ষণ");
       }
       if ((d.includes("ভারত") || d.includes("ইন্ডিয়া") || d.includes("দিল্লী") || d.includes("মুম্বাই")) && badges.length < 2) {
-        badges.push("India Fellowship");
+        badges.push("ভারত থেকে উচ্চতর প্রশিক্ষণ");
       }
       return badges;
     }
