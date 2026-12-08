@@ -668,6 +668,51 @@
       renderDoctors();
     }
 
+    const maleDoctorSvg = `
+      <svg class="w-12 h-12 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="64" height="64" rx="16" fill="#E8F0FA"/>
+        <circle cx="32" cy="24" r="10.5" fill="#1E3A5F"/>
+        <path d="M22.5 23.5C22.5 18 26.5 13.5 32 13.5C37.5 13.5 41.5 18 41.5 23.5V25C41.5 30.2 37.2 34.5 32 34.5C26.8 34.5 22.5 30.2 22.5 25V23.5Z" fill="#F2C9A5"/>
+        <path d="M22 22C22.5 16.5 26.8 13 32 13C37.2 13 41.5 16.5 42 22C40 19.2 36.5 18 32 18C27.5 18 24 19.2 22 22Z" fill="#1E293B"/>
+        <path d="M13 58C13 47 20.5 40 32 40C43.5 40 51 47 51 58V64H13V58Z" fill="#FFFFFF"/>
+        <path d="M26 40.5L32 48L38 40.5" fill="#0D3268"/>
+        <path d="M26 40.5L32 51L38 40.5" stroke="#0D3268" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M23 43V50C23 53.5 25.8 56 29 56" stroke="#D9222A" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="29.5" cy="56" r="2.2" fill="#D9222A"/>
+        <path d="M41 43V49C41 51.5 43 53.5 45 53.5" stroke="#0D3268" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="45" cy="53.5" r="2" fill="#0D3268"/>
+      </svg>`;
+
+    const femaleDoctorSvg = `
+      <svg class="w-12 h-12 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="64" height="64" rx="16" fill="#FCEEF3"/>
+        <path d="M18 27C18 17.5 24 12 32 12C40 12 46 17.5 46 27V38H18V27Z" fill="#0D3268"/>
+        <path d="M23.5 24.5C23.5 19.5 27.2 16 32 16C36.8 16 40.5 19.5 40.5 24.5V26C40.5 30.8 36.7 34.5 32 34.5C27.3 34.5 23.5 30.8 23.5 26V24.5Z" fill="#F2C9A5"/>
+        <path d="M13 58C13 47 20.5 40 32 40C43.5 40 51 47 51 58V64H13V58Z" fill="#FFFFFF"/>
+        <path d="M24 40.5C26.5 44.5 29 46.5 32 46.5C35 46.5 37.5 44.5 40 40.5" fill="#0D3268"/>
+        <path d="M23.5 43.5V50C23.5 53.5 26.2 56 29.5 56" stroke="#D9222A" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="30" cy="56" r="2.2" fill="#D9222A"/>
+        <path d="M40.5 43.5V49C40.5 51.5 42.5 53.5 44.5 53.5" stroke="#0D3268" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="44.5" cy="53.5" r="2" fill="#0D3268"/>
+      </svg>`;
+
+    const femaleNames = ["জাফরিন", "ফারজানা", "আছিয়া", "আসমা-উল-হোসনা", "শারমিন", "নওশীন", "ফরিদা"];
+
+    function isFemaleDoctor(name) {
+      return femaleNames.some(fn => name.includes(fn));
+    }
+
+    function getExperienceLabel(doc) {
+      const txt = `${doc.name} ${doc.badge} ${doc.role}`;
+      if (txt.includes("বিভাগীয় প্রধান") || txt.includes("সাবেক অধ্যাপক") || txt.includes("প্রাক্তন") || txt.includes("অধ্যাপক ডা") || txt.includes("অধ্যাপক (ডা") || txt.includes("প্রফেসর")) {
+        return "20+ বছর অভিজ্ঞতা";
+      }
+      if (txt.includes("সহযোগী অধ্যাপক") || txt.includes("সিনিয়র কনসালটেন্ট")) {
+        return "15+ বছর অভিজ্ঞতা";
+      }
+      return "10+ বছর অভিজ্ঞতা";
+    }
+
     function renderDoctors() {
       const q = (document.getElementById("doctor-search").value || "").toLowerCase().trim();
       const filtered = doctorsData.filter(doc => {
@@ -691,30 +736,32 @@
       grid.innerHTML = filtered.map(doc => {
         const waText = encodeURIComponent(`আসসালামু আলাইকুম, আমি ${doc.name} (${doc.deptName})-এর সিরিয়াল ও চেম্বারের সময় জানতে চাই।`);
         const waLink = `https://wa.me/8801716788301?text=${waText}`;
+        const avatarSvg = isFemaleDoctor(doc.name) ? femaleDoctorSvg : maleDoctorSvg;
+        const expLabel = getExperienceLabel(doc);
         return `
-          <article class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#0D3268]/40 hover:shadow-md transition-all duration-200 flex flex-col justify-between">
+          <article class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#0D3268]/40 hover:shadow-lg transition-all duration-200 flex flex-col justify-between">
             <div>
-              <!-- Clean Clinical Header Row (No Emojis, No Rainbow Colors) -->
+              <!-- Header Row: Specialty Pill + Years of Experience -->
               <div class="flex items-center justify-between gap-2 pb-3 mb-3.5 border-b border-slate-100">
-                <span class="text-[11px] font-bold text-[#0D3268] tracking-wide">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50 text-[#0D3268] border border-blue-100">
                   ${doc.deptName}
                 </span>
-                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200/80 shrink-0">
-                  ${doc.badge}
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200/80 shrink-0">
+                  ${expLabel}
                 </span>
               </div>
 
-              <!-- Prestigious Clinical Crest + Doctor Identity -->
+              <!-- Gender-Based Doctor Portrait Icon + Identity -->
               <div class="flex items-start gap-3.5 mb-3">
-                <div class="w-12 h-12 rounded-xl bg-[#EEF2F7] border border-slate-200/90 text-[#0D3268] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" class="hidden"/>
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
-                  </svg>
+                <div class="relative shrink-0">
+                  ${avatarSvg}
+                  <span title="Verified Specialist" class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-[#0D3268] text-white border-2 border-white flex items-center justify-center">
+                    <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  </span>
                 </div>
                 <div class="min-w-0">
                   <h2 class="text-base font-bold text-slate-900 leading-snug mb-0.5">${doc.name}</h2>
-                  <p class="text-xs font-semibold text-slate-600 leading-snug">${doc.role}</p>
+                  <p class="text-xs font-semibold text-[#0D3268] leading-snug">${doc.role}</p>
                 </div>
               </div>
 
@@ -723,7 +770,7 @@
                 ${doc.degrees}
               </p>
 
-              <!-- Hospital Affiliation with Clean Monochrome Icon -->
+              <!-- Hospital Affiliation -->
               <div class="flex items-start gap-2 text-xs font-semibold text-slate-800 mb-4 pt-2.5 border-t border-slate-100">
                 <svg class="w-4 h-4 text-[#0D3268] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18m0-11h6v11M9 9h.01M9 12h.01M9 15h.01M16 13h.01M16 16h.01"/>
@@ -732,14 +779,14 @@
               </div>
             </div>
 
-            <!-- Clean Action Buttons -->
+            <!-- Action Buttons -->
             <div class="flex items-center gap-2 pt-3 border-t border-slate-100">
-              <a href="${waLink}" target="_blank" class="flex-1 py-2.5 px-3 rounded-lg bg-[#16A34A] hover:bg-green-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition">
+              <a href="${waLink}" target="_blank" class="flex-1 py-2.5 px-3 rounded-xl bg-[#16A34A] hover:bg-green-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition">
                 <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 012.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24M8.53 7.33c-.16 0-.35.06-.53.25-.19.19-.71.69-.71 1.69 0 1 .73 1.96.83 2.1.1.13 1.41 2.22 3.48 3.07.49.21.88.33 1.18.43.5.15.95.13 1.31.08.4-.06 1.23-.5 1.4-.99.18-.49.18-.91.13-.99-.06-.09-.2-.14-.42-.25-.22-.11-1.3-.64-1.5-.71-.2-.07-.35-.11-.5.11-.15.22-.58.71-.71.86-.13.15-.26.17-.48.06-.22-.11-.93-.34-1.77-1.09-.65-.58-1.09-1.3-1.22-1.52-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.36.07-.15.04-.28-.02-.39-.06-.11-.5-1.21-.69-1.65z"/></svg>
                 <span>সিরিয়াল বুক করুন</span>
               </a>
-              <a href="tel:01716788301" aria-label="কল দিন" class="py-2.5 px-3.5 rounded-lg border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs flex items-center justify-center gap-1.5 transition shrink-0">
-                <svg class="w-3.5 h-3.5 fill-current text-[#0D3268]" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <a href="tel:01716788301" aria-label="কল দিন" class="py-2.5 px-3.5 rounded-xl bg-[#D9222A] hover:bg-red-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition shrink-0">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
                 <span>কল</span>
               </a>
             </div>
