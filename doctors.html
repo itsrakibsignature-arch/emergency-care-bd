@@ -183,8 +183,14 @@
 
   <!-- MAIN DOCTORS DIRECTORY -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
-    <div class="flex items-center justify-between mb-4 text-xs sm:text-sm text-slate-600">
-      <span id="doctor-count" class="font-bold text-slate-800">মোট ৩৮ জন বিশেষজ্ঞ চিকিৎসক</span>
+    <div class="flex flex-wrap items-center justify-between gap-2.5 mb-4 text-xs sm:text-sm text-slate-600">
+      <div class="flex items-center gap-2.5 flex-wrap">
+        <span id="doctor-count" class="font-bold text-slate-800">মোট ৩৮ জন বিশেষজ্ঞ চিকিৎসক</span>
+        <button id="intl-toggle-btn" onclick="toggleIntlFilter()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 transition cursor-pointer">
+          <svg class="w-3.5 h-3.5 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 000 18M12 3a13 13 0 010 18"/></svg>
+          <span>UK / USA / বিদেশি ডিগ্রি</span>
+        </button>
+      </div>
       <span class="text-slate-500 text-xs">হটলাইন: <a href="tel:01716788301" class="font-bold text-[#0D3268] hover:underline">01716788301</a></span>
     </div>
 
@@ -754,6 +760,65 @@
     }
 
     let activeDept = "all";
+    let intlOnly = false;
+
+    // Extract prestigious international credentials (London, UK, USA, Singapore, WHO, etc.)
+    function getInternationalBadges(doc) {
+      const d = doc.degrees || "";
+      const badges = [];
+      if (d.includes("লন্ডন")) {
+        if (d.includes("এফআরএসটিএমএইচ")) badges.push("London, UK • FRSTMH");
+        else if (d.includes("এফআরএসএইচ")) badges.push("London, UK • FRSH");
+        else badges.push("London, UK Trained");
+      }
+      if (d.includes("এডিনবার্গ")) {
+        if (d.includes("এফআরসিএস")) badges.push("UK (Edinburgh) • FRCS");
+        else if (d.includes("এফআরসিপি")) badges.push("UK (Edinburgh) • FRCP");
+        else badges.push("UK (Edinburgh)");
+      }
+      if (d.includes("ইউকে") && !d.includes("লন্ডন")) {
+        if (d.includes("সিসিডি (ইউকে)")) badges.push("UK Trained • CCD");
+        else badges.push("UK Fellow");
+      }
+      if (d.includes("আমেরিকা") || d.includes("ইউএসএ") || d.includes("যুক্তরাষ্ট্র") || d.includes("এফএসসিএআই")) {
+        if (d.includes("পিএইচডি (যুক্তরাষ্ট্র)")) badges.push("USA • PhD");
+        else if (d.includes("এফএসিপি")) badges.push("USA • FACP");
+        else if (d.includes("এমএসিপি")) badges.push("USA • MACP");
+        else if (d.includes("এফএসিএস")) badges.push("USA • FACS");
+        else if (d.includes("এফআইসিএস")) badges.push("USA • FICS");
+        else if (d.includes("এফএসসিএআই")) badges.push("USA • FSCAI");
+        else if (d.includes("এসিপিসি")) badges.push("USA • ACPC");
+        else badges.push("USA Trained");
+      }
+      if (d.includes("ডব্লিউএইচও ফেলো")) {
+        badges.push("WHO Fellow");
+      }
+      if (d.includes("সিঙ্গাপুর")) {
+        badges.push("Singapore Trained");
+      }
+      if ((d.includes("ভারত") || d.includes("ইন্ডিয়া") || d.includes("দিল্লী") || d.includes("মুম্বাই")) && badges.length < 2) {
+        badges.push("India Fellowship");
+      }
+      return badges;
+    }
+
+    function highlightDegrees(degrees) {
+      return degrees.replace(
+        /(এফএসিপি \(আমেরিকা\)|এমএসিপি \(ইউএসএ\)|এফএসিপি \(ইউএসএ\)|পিএইচডি \(যুক্তরাষ্ট্র\)|ডব্লিউএইচও ফেলো \(থাইল্যান্ড\)|ডব্লিউএইচও ফেলো|ডিপিএইচ \(লন্ডন\)|সিএইচডিসি \(লন্ডন\)|এফআরএসটিএমএইচ \(ইউকে\)|এফআরএসএইচ \(লন্ডন\)|এফআরসিএস \(এডিনবার্গ\)|এফআরসিপি \(এডিনবার্গ\)|এফএসিএস \(ইউএসএ\)|সিসিডি \(ইউকে\)|এফআইসিএস \(আমেরিকা\)|ইউসিপি \(ইউএসএ\)|এসিপিসি \(ইউএসএ\)|এফএসসিএআই|ফেলো \(সিঙ্গাপুর, দিল্লী, ইউকে\)|ফেলো ইন্টারভেনশনাল নিউরোলজি এন্ড স্ট্রোক \(ইন্ডিয়া\)|ফেলো মুভমেন্ট ডিসঅর্ডার \(ভারত\)|ফেলোশিপ অন ডায়ালাইসিস \(ভারত\), সিঙ্গাপুর|উচ্চতর প্রশিক্ষণ ল্যাপারোস্কপিক সার্জারি \(ভারত\)|প্রশিক্ষণ \(মুম্বাই, সিঙ্গাপুর\))/g,
+        '<strong class="text-[#0D3268] font-bold">$1</strong>'
+      );
+    }
+
+    function toggleIntlFilter() {
+      intlOnly = !intlOnly;
+      const btn = document.getElementById("intl-toggle-btn");
+      if (intlOnly) {
+        btn.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-[#0D3268] text-white border border-[#0D3268] shadow-xs transition cursor-pointer";
+      } else {
+        btn.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 transition cursor-pointer";
+      }
+      renderDoctors();
+    }
 
     function renderFilters() {
       const container = document.getElementById("dept-filters");
@@ -773,6 +838,9 @@
 
     function resetFilter() {
       activeDept = "all";
+      intlOnly = false;
+      const btn = document.getElementById("intl-toggle-btn");
+      if (btn) btn.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 transition cursor-pointer";
       document.getElementById("doctor-search").value = "";
       renderFilters();
       renderDoctors();
@@ -782,9 +850,11 @@
       const q = (document.getElementById("doctor-search").value || "").toLowerCase().trim();
       const filtered = doctorsData.filter(doc => {
         const matchDept = activeDept === "all" || doc.deptId === activeDept;
-        const haystack = `${doc.name} ${doc.deptName} ${doc.degrees} ${doc.role} ${doc.hospital} ${doc.keywords}`.toLowerCase();
+        const intlBadges = getInternationalBadges(doc);
+        const matchIntl = !intlOnly || intlBadges.length > 0;
+        const haystack = `${doc.name} ${doc.deptName} ${doc.degrees} ${doc.role} ${doc.hospital} ${doc.keywords} ${intlBadges.join(" ")}`.toLowerCase();
         const matchQuery = q === "" || haystack.includes(q);
-        return matchDept && matchQuery;
+        return matchDept && matchIntl && matchQuery;
       });
 
       const grid = document.getElementById("doctors-grid");
@@ -803,6 +873,17 @@
         const waLink = `https://wa.me/8801716788301?text=${waText}`;
         const avatarSvg = isFemaleDoctor(doc.name) ? getFemaleDoctorIcon(idx) : getMaleDoctorIcon(idx);
         const expLabel = getExperienceLabel(doc);
+        const intlBadges = getInternationalBadges(doc);
+        const intlStripHtml = intlBadges.length > 0 ? `
+          <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
+            ${intlBadges.map(b => `
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-50/90 text-amber-900 border border-amber-200/90">
+                <svg class="w-3 h-3 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 000 18M12 3a13 13 0 010 18"/></svg>
+                <span>${b}</span>
+              </span>
+            `).join("")}
+          </div>
+        ` : "";
         return `
           <article class="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-xs hover:border-[#0D3268]/40 hover:shadow-lg transition-all duration-200 flex flex-col justify-between">
             <div>
@@ -825,9 +906,11 @@
                 </div>
               </div>
 
-              <!-- Qualifications -->
+              ${intlStripHtml}
+
+              <!-- Qualifications (International degrees highlighted) -->
               <p class="text-xs text-slate-600 leading-relaxed mb-3.5">
-                ${doc.degrees}
+                ${highlightDegrees(doc.degrees)}
               </p>
 
               <!-- Hospital Affiliation -->
