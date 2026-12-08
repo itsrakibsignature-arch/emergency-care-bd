@@ -1,16 +1,6 @@
 {
     "redirects":  [
                       {
-                          "destination":  "/",
-                          "permanent":  false,
-                          "source":  "/doctors"
-                      },
-                      {
-                          "destination":  "/",
-                          "permanent":  false,
-                          "source":  "/doctors.html"
-                      },
-                      {
                           "destination":  "/guides/jashore-to-dhaka-icu-bed-booking",
                           "permanent":  true,
                           "source":  "/article",

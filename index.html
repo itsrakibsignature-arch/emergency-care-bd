@@ -227,7 +227,8 @@
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     * { font-family: 'Hind Siliguri', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; box-sizing: border-box; }
-    body { background-color: #FAF8F5; color: #1E293B; }
+    body { background-color: #FAF8F5; color: #1E293B; padding-bottom: 64px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
     @keyframes pulseCall {
       0% { box-shadow: 0 0 0 0 rgba(217, 34, 42, 0.6); }
       70% { box-shadow: 0 0 0 10px rgba(217, 34, 42, 0); }
@@ -308,6 +309,9 @@
         <nav class="space-y-2 text-sm font-bold text-slate-700">
           <a href="/" class="flex items-center gap-3 p-2.5 rounded-xl bg-red-50 text-[#D9222A]">
             <span>🏠</span> <span>হোম (জরুরি বেড)</span>
+          </a>
+          <a href="/doctors" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+            <span>🩺</span> <span>বিশেষজ্ঞ ডাক্তার ও সিরিয়াল (38+)</span>
           </a>
           <a href="/articles" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
             <span>📖</span> <span>জরুরি স্বাস্থ্য সহায়িকা</span>
@@ -1079,6 +1083,20 @@ c4 26 5 51 4 56 -2 6 -28 -2 -56 -17z" />
       }
     })();
   </script>
+
+  <!-- CLEAN APP-STYLE MOBILE BOTTOM NAVIGATION BAR -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#EAE5DC] md:hidden shadow-[0_-4px_16px_rgba(0,0,0,0.06)]">
+    <div class="grid grid-cols-2 divide-x divide-slate-100 h-14">
+      <a href="/" class="flex items-center justify-center gap-2 text-xs font-black text-[#D9222A] bg-red-50/60 border-t-2 border-[#D9222A]">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="/doctors" class="flex items-center justify-center gap-2 text-xs font-bold text-slate-700 hover:text-[#0D3268] transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span>Doctor Appointments</span>
+      </a>
+    </div>
+  </nav>
 
   <!-- Vercel Web Analytics -->
   <script defer src="/_vercel/insights/script.js"></script>
