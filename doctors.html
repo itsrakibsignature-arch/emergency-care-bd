@@ -23,21 +23,44 @@
   <meta property="twitter:description" content="মেডিসিন, হৃদরোগ, নিউরো, শিশু, কিডনি, লিভার, সার্জারি ও গাইনী বিভাগের ৩৮+ শীর্ষ বিশেষজ্ঞ ডাক্তারের সিরিয়াল বুকিং।" />
   <meta property="twitter:image" content="https://www.emergencycarebd.site/icu-hero.png" />
 
-  <!-- Structured Data -->
+  <!-- Structured Data (MedicalWebPage + Physician Directory ItemList for Google SEO) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MedicalWebPage",
-    "url": "https://www.emergencycarebd.site/doctors",
-    "name": "বিশেষজ্ঞ চিকিৎসক তালিকা ও সিরিয়াল | Emergency Care BD",
-    "description": "ঢাকা মেডিকেল কলেজ, বিএসএমএমইউ, জাতীয় হৃদরোগ ইন্সটিটিউট, ঢাকা শিশু হাসপাতাল ও বারডেমের ৩৮+ শীর্ষ বিশেষজ্ঞ ডাক্তারের ডিরেক্টরি ও সিরিয়াল বুকিং।",
-    "inLanguage": "bn-BD",
-    "publisher": {
-      "@type": "MedicalOrganization",
-      "name": "Emergency Care BD",
-      "url": "https://www.emergencycarebd.site",
-      "telephone": "+8801716788301"
-    }
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "url": "https://www.emergencycarebd.site/doctors",
+        "name": "বিশেষজ্ঞ চিকিৎসক তালিকা ও সিরিয়াল | Emergency Care BD",
+        "description": "ঢাকা মেডিকেল কলেজ, বিএসএমএমইউ, জাতীয় হৃদরোগ ইন্সটিটিউট, ঢাকা শিশু হাসপাতাল ও বারডেমের ৩৮+ শীর্ষ বিশেষজ্ঞ ডাক্তারের ডিরেক্টরি ও সিরিয়াল বুকিং।",
+        "inLanguage": "bn-BD",
+        "publisher": {
+          "@type": "MedicalOrganization",
+          "name": "Emergency Care BD",
+          "url": "https://www.emergencycarebd.site",
+          "telephone": "+8801716788301"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "ঢাকার শীর্ষ বিশেষজ্ঞ চিকিৎসক তালিকা (DMCH, BSMMU, NICVD, NINS, NIKDU, BIRDEM)",
+        "numberOfItems": 38,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ এ কে এম আমিনুল হক", "medicalSpecialty": "Internal Medicine", "hospitalAffiliation": { "@type": "Hospital", "name": "ঢাকা মেডিকেল কলেজ ও হাসপাতাল" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ এস এম আহসান হাবীব", "medicalSpecialty": "Cardiology", "hospitalAffiliation": { "@type": "Hospital", "name": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (BSMMU)" } } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "Physician", "name": "ডাঃ জাফরিন জাহান", "medicalSpecialty": "Cardiology", "hospitalAffiliation": { "@type": "Hospital", "name": "জাতীয় হৃদরোগ ইন্সটিটিউট ও হাসপাতাল, ঢাকা" } } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ মোঃ আব্দুল মান্নান", "medicalSpecialty": "Pediatrics", "hospitalAffiliation": { "@type": "Hospital", "name": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (BSMMU)" } } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ সুভাষ কান্তি দে", "medicalSpecialty": "Neurology", "hospitalAffiliation": { "@type": "Hospital", "name": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (BSMMU)" } } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ এম. এস জহিরুল হক চৌধুরী", "medicalSpecialty": "Neurology", "hospitalAffiliation": { "@type": "Hospital", "name": "ন্যাশনাল ইনস্টিটিউট অব নিউরোসায়েন্সস ও হাসপাতাল (NINS)" } } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ আছিয়া খানম", "medicalSpecialty": "Nephrology", "hospitalAffiliation": { "@type": "Hospital", "name": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (BSMMU)" } } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "Physician", "name": "ডাঃ মোঃ মোস্তাফিজুর রহমান", "medicalSpecialty": "Nephrology", "hospitalAffiliation": { "@type": "Hospital", "name": "ন্যাশনাল ইনস্টিটিউট অব কিডনি ডিজিজ এন্ড ইউরোলজি (NIKDU)" } } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "Physician", "name": "অধ্যাপক ডাঃ আকরাম হোসেন", "medicalSpecialty": "Surgery", "hospitalAffiliation": { "@type": "Hospital", "name": "গণস্বাস্থ্য নগর হাসপাতাল" } } },
+          { "@type": "ListItem", "position": 10, "item": { "@type": "Physician", "name": "অধ্যাপক ডা: মাহবুব আনোয়ার", "medicalSpecialty": "Pulmonology", "hospitalAffiliation": { "@type": "Hospital", "name": "জেড এইচ শিকদার ওমেন্স মেডিকেল কলেজ ও হাসপাতাল" } } },
+          { "@type": "ListItem", "position": 11, "item": { "@type": "Physician", "name": "ডাঃ প্রশান্ত প্রসুন দে", "medicalSpecialty": "Endocrinology", "hospitalAffiliation": { "@type": "Hospital", "name": "ইউনাইটেড হসপিটাল, ঢাকা" } } },
+          { "@type": "ListItem", "position": 12, "item": { "@type": "Physician", "name": "প্রফেসর ডাঃ মোঃ ইউসুফ হায়দার", "medicalSpecialty": "Otolaryngology", "hospitalAffiliation": { "@type": "Hospital", "name": "ইউনিভার্সেল মেডিকেল কলেজ হাসপাতাল, ঢাকা" } } }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -931,6 +954,11 @@
     }
 
     document.addEventListener("DOMContentLoaded", function() {
+      const params = new URLSearchParams(window.location.search);
+      const deptParam = (params.get("dept") || "").toLowerCase().trim();
+      if (deptParam && departments.some(d => d.id === deptParam)) {
+        activeDept = deptParam;
+      }
       renderFilters();
       renderDoctors();
     });
