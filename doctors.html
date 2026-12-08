@@ -23,7 +23,7 @@
   <meta property="twitter:description" content="মেডিসিন, হৃদরোগ, নিউরো, শিশু, কিডনি, লিভার, সার্জারি ও গাইনী বিভাগের ৩৮+ শীর্ষ বিশেষজ্ঞ ডাক্তারের সিরিয়াল বুকিং।" />
   <meta property="twitter:image" content="https://www.emergencycarebd.site/icu-hero.png" />
 
-  <!-- Structured Data (Physician Directory Schema) -->
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,16 +49,34 @@
 
   <style>
     * { font-family: 'Hind Siliguri', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; box-sizing: border-box; }
-    body { background-color: #F7F8FA; color: #1E293B; padding-bottom: 68px; }
+    body { background-color: #F4F7FB; color: #1E293B; padding-bottom: 76px; }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
-    .dept-pill { cursor: pointer; user-select: none; white-space: nowrap; transition: all 0.15s ease; }
-    .dept-pill.active {
-      background-color: #0D3268;
-      color: #FFFFFF;
-      border-color: #0D3268;
+
+    .hero-blue-canvas {
+      background: radial-gradient(circle at 80% 10%, #2484F5 0%, #1055B5 48%, #0D3268 100%);
     }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .organ-pill {
+      cursor: pointer;
+      user-select: none;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .organ-pill:hover {
+      background: rgba(255, 255, 255, 0.26);
+      transform: translateY(-1px);
+    }
+    .organ-pill.active {
+      background: #FFFFFF;
+      color: #0D3268;
+      border-color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(9, 25, 60, 0.28);
+      transform: translateY(-1px);
+    }
   </style>
 
   <!-- Favicon -->
@@ -70,10 +88,10 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0D3268">
 </head>
-<body class="bg-[#F7F8FA] text-slate-800 antialiased selection:bg-[#0D3268] selection:text-white">
+<body class="bg-[#F4F7FB] text-slate-800 antialiased selection:bg-[#0D3268] selection:text-white">
 
   <!-- NAVBAR -->
-  <nav class="bg-white border-b border-slate-200 py-1 px-3 sm:px-6 sticky top-0 z-40">
+  <nav class="bg-white border-b border-slate-200/80 py-1 px-3 sm:px-6 sticky top-0 z-40">
     <div class="max-w-7xl mx-auto relative flex items-center justify-between min-h-[58px] sm:min-h-[68px]">
       <button onclick="toggleMenu()" aria-label="Menu" class="p-1.5 text-slate-800 hover:text-[#0D3268] focus:outline-none transition shrink-0 z-10 flex items-center justify-center">
         <svg class="w-6 h-6 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -108,7 +126,7 @@
             <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
             <span>হোম (জরুরি আইসিইউ বেড)</span>
           </a>
-          <a href="/doctors" class="flex items-center gap-3 p-2.5 rounded-lg bg-slate-100 text-[#0D3268] font-bold">
+          <a href="/doctors" class="flex items-center gap-3 p-2.5 rounded-lg bg-blue-50 text-[#0D3268] font-bold">
             <svg class="w-4 h-4 text-[#0D3268]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
             <span>বিশেষজ্ঞ ডাক্তার ও সিরিয়াল</span>
           </a>
@@ -130,66 +148,43 @@
     </div>
   </div>
 
-  <!-- CALM CLINICAL HEADER -->
-  <section class="pt-7 pb-6 px-4 sm:px-6 bg-white border-b border-slate-200">
-    <div class="max-w-5xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto">
-        <p class="text-xs font-bold uppercase tracking-wider text-[#0D3268] mb-1.5">Emergency Care BD • কনসালটেন্ট ডিরেক্টরি</p>
-        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 leading-tight mb-2.5">
-          বিশেষজ্ঞ চিকিৎসক তালিকা ও সিরিয়াল
-        </h1>
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
-          ঢাকা মেডিকেল, বিএসএমএমইউ, জাতীয় হৃদরোগ ইন্সটিটিউট, ঢাকা শিশু হাসপাতাল ও বারডেমের বিশেষজ্ঞ অধ্যাপক ও কনসালটেন্ট ডাক্তারদের সিরিয়াল নিতে সরাসরি কল বা হোয়াটসঅ্যাপ করুন।
-        </p>
+  <!-- LUMINOUS BLUE HERO WITH GLASSMORPHIC ORGAN CATEGORY PILLS (INSPIRED BY REF IMAGE 2) -->
+  <section class="hero-blue-canvas text-white pt-7 pb-8 px-4 sm:px-6 rounded-b-[32px] shadow-lg">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-2 tracking-tight">
+        বিশেষজ্ঞ চিকিৎসক তালিকা ও সিরিয়াল
+      </h1>
+      <p class="text-xs sm:text-sm text-blue-100/90 max-w-2xl mx-auto leading-relaxed mb-5">
+        ঢাকা মেডিকেল, বিএসএমএমইউ, জাতীয় হৃদরোগ ইন্সটিটিউট, ঢাকা শিশু হাসপাতাল ও বারডেমের বিশেষজ্ঞ অধ্যাপক ও কনসালটেন্ট ডাক্তারদের সিরিয়াল নিতে সরাসরি কল বা হোয়াটসঅ্যাপ করুন।
+      </p>
 
-        <!-- SEARCH BAR -->
-        <div class="max-w-xl mx-auto mb-5">
-          <div class="relative">
-            <input
-              type="text"
-              id="doctor-search"
-              placeholder="ডাক্তারের নাম, বিভাগ বা হাসপাতালের নাম লিখুন (যেমন: হৃদরোগ, শিশু, DMCH)..."
-              class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 bg-[#F8FAFC] focus:bg-white text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0D3268] focus:border-[#0D3268] transition"
-              oninput="renderDoctors()"
-            />
-            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-            </svg>
-          </div>
+      <!-- SEARCH INPUT -->
+      <div class="max-w-xl mx-auto mb-6">
+        <div class="relative">
+          <input
+            type="text"
+            id="doctor-search"
+            placeholder="ডাক্তারের নাম, বিভাগ বা হাসপাতাল দিয়ে খুঁজুন..."
+            class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-white/95 text-slate-900 placeholder-slate-400 text-sm font-medium shadow-md focus:outline-none focus:ring-2 focus:ring-white/80"
+            oninput="renderDoctors()"
+          />
+          <svg class="w-4 h-4 text-[#0D3268] absolute left-4 top-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
         </div>
       </div>
 
-      <!-- 3-STEP TRANSPARENT PROCESS BAR (BUILDS REAL HUMAN TRUST) -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 max-w-4xl mx-auto text-xs text-slate-700 pt-2">
-        <div class="flex items-center gap-2.5 bg-[#F8FAFC] border border-slate-200/80 rounded-xl px-3.5 py-2.5">
-          <span class="w-6 h-6 rounded-full bg-[#0D3268] text-white font-bold text-xs flex items-center justify-center shrink-0">১</span>
-          <span class="font-medium">ডাক্তার বেছে হোয়াটসঅ্যাপ বা কল করুন</span>
-        </div>
-        <div class="flex items-center gap-2.5 bg-[#F8FAFC] border border-slate-200/80 rounded-xl px-3.5 py-2.5">
-          <span class="w-6 h-6 rounded-full bg-[#0D3268] text-white font-bold text-xs flex items-center justify-center shrink-0">২</span>
-          <span class="font-medium">চেম্বারের খালি দিন ও সময় কনফার্ম করুন</span>
-        </div>
-        <div class="flex items-center gap-2.5 bg-[#F8FAFC] border border-slate-200/80 rounded-xl px-3.5 py-2.5">
-          <span class="w-6 h-6 rounded-full bg-[#0D3268] text-white font-bold text-xs flex items-center justify-center shrink-0">৩</span>
-          <span class="font-medium">সরাসরি চেম্বারে গিয়ে ভিজিট দিন (অগ্রিম ফি নেই)</span>
-        </div>
+      <!-- ORGAN-BASED GLASSMORPHIC CATEGORY PILLS (WRAPPED CENTERED CLOUD LIKE REF IMAGE 2) -->
+      <div id="dept-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 max-w-3xl mx-auto">
+        <!-- Populated dynamically with crisp organ SVGs -->
       </div>
     </div>
   </section>
 
-  <!-- STICKY DEPARTMENT FILTER PILLS (CLEAN, ZERO EMOJI) -->
-  <div class="sticky top-[66px] sm:top-[76px] z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 py-3 px-4">
-    <div class="max-w-6xl mx-auto">
-      <div id="dept-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
-        <!-- Populated dynamically -->
-      </div>
-    </div>
-  </div>
-
-  <!-- MAIN DOCTORS DIRECTORY (CALM CLINICAL AUTHORITY CARDS) -->
+  <!-- MAIN DOCTORS DIRECTORY -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
     <div class="flex items-center justify-between mb-4 text-xs sm:text-sm text-slate-600">
-      <span id="doctor-count" class="font-semibold text-slate-700">মোট ৩৮ জন বিশেষজ্ঞ চিকিৎসক</span>
+      <span id="doctor-count" class="font-bold text-slate-800">মোট ৩৮ জন বিশেষজ্ঞ চিকিৎসক</span>
       <span class="text-slate-500 text-xs">হটলাইন: <a href="tel:01716788301" class="font-bold text-[#0D3268] hover:underline">01716788301</a></span>
     </div>
 
@@ -205,16 +200,16 @@
     </div>
 
     <!-- CALM INSTITUTIONAL ASSISTANCE BOX -->
-    <div class="mt-10 rounded-2xl bg-[#0D3268] text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
+    <div class="mt-10 rounded-2xl bg-[#0D3268] text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5 shadow-md">
       <div class="space-y-1.5 max-w-xl">
         <h2 class="text-lg sm:text-xl font-bold leading-snug">রোগীর জন্য কোন বিভাগের ডাক্তার দেখাবেন বুঝতে পারছেন না?</h2>
-        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">রোগীর পূর্বের প্রেসক্রিপশন বা সমস্যার কথা হোয়াটসঅ্যাপে জানালে আমাদের কো-অর্ডিনেটর সঠিক বিশেষজ্ঞ ডাক্তার ও চেম্বারের সময় জানিয়ে সিরিয়াল করে দেবেন।</p>
+        <p class="text-xs sm:text-sm text-blue-100 leading-relaxed">রোগীর পূর্বের প্রেসক্রিপশন বা সমস্যার কথা হোয়াটসঅ্যাপে জানালে আমাদের কো-অর্ডিনেটর সঠিক বিশেষজ্ঞ ডাক্তার ও চেম্বারের সময় জানিয়ে সিরিয়াল করে দেবেন।</p>
       </div>
       <div class="flex flex-wrap gap-2.5 shrink-0">
-        <a href="https://wa.me/8801716788301?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A6%9C%E0%A7%8D%E0%A6%9E%20%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" class="py-2.5 px-5 rounded-lg bg-[#16A34A] hover:bg-green-700 text-white font-bold text-xs sm:text-sm transition inline-flex items-center gap-2">
+        <a href="https://wa.me/8801716788301?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A6%9C%E0%A7%8D%E0%A6%9E%20%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" class="py-2.5 px-5 rounded-xl bg-[#16A34A] hover:bg-green-700 text-white font-bold text-xs sm:text-sm transition inline-flex items-center gap-2">
           হোয়াটসঅ্যাপে মেসেজ দিন
         </a>
-        <a href="tel:01716788301" class="py-2.5 px-5 rounded-lg bg-white text-[#0D3268] hover:bg-slate-100 font-bold text-xs sm:text-sm transition inline-flex items-center gap-2">
+        <a href="tel:01716788301" class="py-2.5 px-5 rounded-xl bg-white text-[#0D3268] hover:bg-slate-100 font-bold text-xs sm:text-sm transition inline-flex items-center gap-2">
           কল: 01716788301
         </a>
       </div>
@@ -244,16 +239,16 @@
     </div>
   </footer>
 
-  <!-- CLEAN APP-STYLE MOBILE BOTTOM NAVIGATION BAR -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-200 md:hidden shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
-    <div class="grid grid-cols-2 divide-x divide-slate-100 h-14">
-      <a href="/" class="flex items-center justify-center gap-2 text-xs font-semibold text-slate-600 hover:text-[#0D3268] transition">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-        <span>Home</span>
+  <!-- STYLE #05: PILL HIGHLIGHT MOBILE BOTTOM NAVIGATION BAR -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/90 md:hidden shadow-[0_-4px_20px_rgba(13,50,104,0.08)] px-4 py-1.5">
+    <div class="grid grid-cols-2 gap-3 max-w-md mx-auto">
+      <a href="/" class="flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-500 hover:text-[#0D3268] transition">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span class="text-[11px] font-semibold">Home</span>
       </a>
-      <a href="/doctors" class="flex items-center justify-center gap-2 text-xs font-bold text-[#0D3268] bg-slate-50 border-t-2 border-[#0D3268]">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-        <span>Doctor Appointments</span>
+      <a href="/doctors" class="flex flex-col items-center justify-center py-1.5 rounded-2xl bg-[#0D3268]/10 text-[#0D3268] transition">
+        <svg class="w-5 h-5 mb-0.5 fill-current" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-2 .9-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm-7-8h-2v2H8v2h2v2h2v-2h2v-2h-2v-2z"/></svg>
+        <span class="text-[11px] font-bold">Doctor Appointments</span>
       </a>
     </div>
   </nav>
@@ -319,7 +314,7 @@
       // 2. কার্ডিওলজি / হৃদরোগ (3)
       {
         name: "অধ্যাপক ডাঃ এস এম আহসান হাবীব",
-        deptId: "cardiology", deptName: "কার্ডিওলজি ও হৃদরোগ",
+        deptId: "cardiology", deptName: "হৃদরোগ ও কার্ডিওলজি",
         badge: "অধ্যাপক • BSMMU",
         degrees: "এমবিবিএস (ডিএমসি), এমডি (কার্ডিওলজি)",
         role: "অধ্যাপক, ইন্টারভেনশনাল কার্ডিওলজিস্ট ও মেডিসিন বিশেষজ্ঞ",
@@ -328,7 +323,7 @@
       },
       {
         name: "ডাঃ মোঃ জাফর ইকবাল জামালী",
-        deptId: "cardiology", deptName: "কার্ডিওলজি ও হৃদরোগ",
+        deptId: "cardiology", deptName: "হৃদরোগ ও কার্ডিওলজি",
         badge: "সহকারী অধ্যাপক • BSMMU",
         degrees: "এমবিবিএস, বিসিএস, এমপিএইচ, সিসিডি (বারডেম), এমডি (কার্ডিওলজি)",
         role: "সহকারী অধ্যাপক, মেডিসিন, কার্ডিওলজি ও ডায়াবেটিস বিশেষজ্ঞ",
@@ -337,7 +332,7 @@
       },
       {
         name: "ডাঃ জাফরিন জাহান",
-        deptId: "cardiology", deptName: "কার্ডিওলজি ও হৃদরোগ",
+        deptId: "cardiology", deptName: "হৃদরোগ ও কার্ডিওলজি",
         badge: "অধ্যাপক • NICVD",
         degrees: "এমবিবিএস, এমডি (কার্ডিওলজি), এফএসসিএআই",
         role: "অধ্যাপক (কার্ডিওলজি), ক্লিনিক্যাল ও ইন্টারভেনশনাল কার্ডিওলজিস্ট",
@@ -348,7 +343,7 @@
       // 3. শিশু ও নবজাতক (4)
       {
         name: "অধ্যাপক ডাঃ মোঃ আব্দুল মান্নান",
-        deptId: "pediatrics", deptName: "শিশু ও নবজাতক (NICU)",
+        deptId: "pediatrics", deptName: "শিশু ও নবজাতক",
         badge: "প্রাক্তন বিভাগীয় প্রধান • BSMMU",
         degrees: "এমবিবিএস, এফসিপিএস, এমডি (শিশু রোগ), এমডি (নিওনেটোলজি), ফেলো (সিঙ্গাপুর, দিল্লী, ইউকে)",
         role: "অধ্যাপক ও বিভাগীয় প্রধান (প্রাক্তন), নবজাতক ও শিশুরোগ বিশেষজ্ঞ",
@@ -386,7 +381,7 @@
       // 4. নিউরোমেডিসিন (3)
       {
         name: "অধ্যাপক ডাঃ সুভাষ কান্তি দে",
-        deptId: "neurology", deptName: "নিউরোমেডিসিন ও স্ট্রোক",
+        deptId: "neurology", deptName: "নিউরোমেডিসিন",
         badge: "বিভাগীয় প্রধান • BSMMU",
         degrees: "এমবিবিএস, এমডি (নিউরোলজি), ফেলো ইন্টারভেনশনাল নিউরোলজি এন্ড স্ট্রোক (ইন্ডিয়া)",
         role: "অধ্যাপক ও বিভাগীয় প্রধান, স্ট্রোক এন্ড ইন্টারভেনশনাল নিউরোলজি",
@@ -395,7 +390,7 @@
       },
       {
         name: "অধ্যাপক ডাঃ এম. এস জহিরুল হক চৌধুরী",
-        deptId: "neurology", deptName: "নিউরোমেডিসিন ও স্ট্রোক",
+        deptId: "neurology", deptName: "নিউরোমেডিসিন",
         badge: "ইউনিট প্রধান • NINS",
         degrees: "এমবিবিএস, বিসিএস (স্বাস্থ্য), এমএসিপি (ইউএসএ), এমডি (নিউরো-মেডিসিন), ফেলো মুভমেন্ট ডিসঅর্ডার (ভারত)",
         role: "অধ্যাপক (ক্লিনিক্যাল নিউরোলজি) | স্ট্রোক, মাথাব্যথা, প্যারালাইসিস, খিঁচুনি",
@@ -415,7 +410,7 @@
       // 5. কিডনি / নেফ্রোলজি (4)
       {
         name: "অধ্যাপক ডাঃ আছিয়া খানম",
-        deptId: "kidney", deptName: "নেফ্রোলজি ও কিডনি",
+        deptId: "kidney", deptName: "কিডনি ও নেফ্রোলজি",
         badge: "প্রাক্তন বিভাগীয় প্রধান • BSMMU",
         degrees: "এমবিবিএস, এমডি (নেফ্রোলজি)",
         role: "অধ্যাপক ও বিভাগীয় প্রধান (প্রাক্তন), কিডনি রোগ বিশেষজ্ঞ",
@@ -529,7 +524,7 @@
       // 8. বক্ষব্যাধি / চেস্ট (2)
       {
         name: "অধ্যাপক ডা: মাহবুব আনোয়ার",
-        deptId: "chest", deptName: "বক্ষব্যাধি ও মেডিসিন",
+        deptId: "chest", deptName: "বক্ষব্যাধি ও ফুসফুস",
         badge: "অধ্যাপক • FRCP (UK)",
         degrees: "এমবিবিএস, ডিটিসিডি, এমডি (চেস্ট), এফসিসিপি, ইউসিপি (ইউএসএ), এফআরসিপি (এডিনবার্গ)",
         role: "অধ্যাপক, বক্ষব্যাধি ও মেডিসিন বিশেষজ্ঞ",
@@ -538,7 +533,7 @@
       },
       {
         name: "ডা: হাবিবুর রহমান",
-        deptId: "chest", deptName: "বক্ষব্যাধি ও ব্রঙ্কোস্কপি",
+        deptId: "chest", deptName: "বক্ষব্যাধি ও ফুসফুস",
         badge: "কনসালটেন্ট • NIDCH",
         degrees: "এমবিবিএস, বিসিএস (স্বাস্থ্য), এমডি (চেস্ট), এসিপিসি (ইউএসএ)",
         role: "কনসালটেন্ট, ব্রঙ্কোস্কপি, বক্ষব্যাধি ও মেডিসিন বিশেষজ্ঞ",
@@ -549,7 +544,7 @@
       // 9. লিভার ও গ্যাস্ট্রোএন্টারোলজি (2)
       {
         name: "অধ্যাপক ডাঃ মোঃ জমসেদ আলম খান",
-        deptId: "gastro", deptName: "গ্যাস্ট্রোএন্টারোলজি ও লিভার",
+        deptId: "gastro", deptName: "লিভার ও গ্যাস্ট্রো",
         badge: "প্রাক্তন বিভাগীয় প্রধান • সোহরাওয়ার্দী",
         degrees: "এমবিবিএস, এমসিপিএস (মেডিসিন), এমডি (হেপাটোলজি)",
         role: "প্রফেসর ও বিভাগীয় প্রধান (প্রাক্তন), হেপাটোলজিস্ট ও গ্যাস্ট্রোএন্টারোলজিস্ট",
@@ -558,7 +553,7 @@
       },
       {
         name: "ডা. মুহাম্মদ আশরাফ হোসেন গাজী",
-        deptId: "gastro", deptName: "লিভার বিভাগ",
+        deptId: "gastro", deptName: "লিভার ও গ্যাস্ট্রো",
         badge: "কনসালটেন্ট • হেপাটোলজি",
         degrees: "এমবিবিএস, বিসিএস (স্বাস্থ্য), সিসিডি, এমডি (হেপাটোলজি)",
         role: "কনসালটেন্ট, লিভার বিভাগ",
@@ -569,7 +564,7 @@
       // 10. হরমোন ও ডায়াবেটিস (2)
       {
         name: "ডাঃ প্রশান্ত প্রসুন দে",
-        deptId: "hormone", deptName: "হরমোন ও ডায়াবেটিস",
+        deptId: "hormone", deptName: "হরমোন ও থাইরয়েড",
         badge: "সিনিয়র কনসালটেন্ট • ইউনাইটেড",
         degrees: "এমবিবিএস, এমডি (এন্ডোক্রাইনোলজি)",
         role: "সিনিয়র কনসালটেন্ট, হরমোন, ডায়াবেটিস ও মেডিসিন বিশেষজ্ঞ",
@@ -578,7 +573,7 @@
       },
       {
         name: "ডাঃ এ কে এম কামরুল হুদা",
-        deptId: "hormone", deptName: "ডায়াবেটিস, থাইরয়েড ও হরমোন",
+        deptId: "hormone", deptName: "হরমোন ও থাইরয়েড",
         badge: "সহযোগী অধ্যাপক • বারডেম",
         degrees: "এমবিবিএস (ডিএমসি), ডিইএম (বারডেম)",
         role: "সহযোগী অধ্যাপক, এন্ডোক্রাইনোলজি বিভাগ",
@@ -589,7 +584,7 @@
       // 11. নাক, কান, গলা (ENT - 2)
       {
         name: "প্রফেসর ডাঃ মোঃ ইউসুফ হায়দার",
-        deptId: "ent", deptName: "নাক, কান, গলা (ENT)",
+        deptId: "ent", deptName: "নাক, কান, গলা",
         badge: "বিভাগীয় প্রধান • ENT",
         degrees: "এমবিবিএস (সিএমসি), বিসিএস (স্বাস্থ্য), ডিএলও, এমএস (ইএনটি), প্রশিক্ষণ (মুম্বাই, সিঙ্গাপুর)",
         role: "অধ্যাপক ও বিভাগীয় প্রধান (ইএনটি), হেড-নেক ক্যান্সার সার্জারি",
@@ -598,7 +593,7 @@
       },
       {
         name: "ডাঃ মোহাম্মদ হাবিবুর রহমান পলাশ",
-        deptId: "ent", deptName: "নাক, কান, গলা (ENT)",
+        deptId: "ent", deptName: "নাক, কান, গলা",
         badge: "সহকারী অধ্যাপক • BSMMU",
         degrees: "এমবিবিএস, ডিএলও, এমএস (ইএনটি)",
         role: "সহকারী অধ্যাপক, নাক, কান, গলা ও হেড-নেক সার্জারি বিশেষজ্ঞ",
@@ -609,7 +604,7 @@
       // 12. রক্ত রোগ ও ক্যান্সার (2)
       {
         name: "ডাঃ মোঃ তালহা ইসলাম",
-        deptId: "hematology", deptName: "রক্ত রোগ (হেমাটোলজি)",
+        deptId: "hematology", deptName: "রক্ত রোগ",
         badge: "কনসালটেন্ট • BSMMU",
         degrees: "এমবিবিএস (এসএসএমসি), এমডি (হেমাটোলজি)",
         role: "কনসালটেন্ট, হেমাটোলজি বিভাগ",
@@ -618,7 +613,7 @@
       },
       {
         name: "ডাঃ আহমেদ আল মামুন সুইট",
-        deptId: "oncology", deptName: "ক্যান্সার (অনকোলজি)",
+        deptId: "oncology", deptName: "ক্যান্সার",
         badge: "কনসালটেন্ট • BSMMU",
         degrees: "এমবিবিএস (এসএসএমসি), এমডি (অনকোলজি)",
         role: "কনসালটেন্ট, ক্লিনিক্যাল অ্যান্ড রেডিয়েশন অনকোলজি",
@@ -627,74 +622,119 @@
       }
     ];
 
+    // Custom Detailed Anatomical Organ SVGs (Matching Ref Image 2 aesthetic!)
+    const organIcons = {
+      all: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" fill="#38BDF8"/><rect x="13" y="3" width="8" height="8" rx="2" fill="#F87171"/><rect x="3" y="13" width="8" height="8" rx="2" fill="#34D399"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#FBBF24"/></svg>`,
+      cardiology: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-8.5-9.2C2.3 8 4.8 4.5 8.2 4.5c1.8 0 3.1 1 3.8 2.2.7-1.2 2-2.2 3.8-2.2 3.4 0 5.9 3.5 4.7 7.3C19 16.5 12 21 12 21z" fill="#EF4444"/><path d="M9.5 4.5V2.5M14.5 5V3M7 11.5h2.2l1.3-2.5 2 5 1.3-2.5H17" stroke="#FEE2E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+      neurology: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M9.5 4C7 4 5 5.8 5 8.2c0 .6.1 1.2.4 1.7C4 10.6 3.5 12 3.8 13.5c.3 1.4 1.4 2.4 2.7 2.6.4 1.7 1.9 2.9 3.7 2.9.7 0 1.3-.2 1.8-.5V4.5c-.6-.3-1.5-.5-2.5-.5z" fill="#F472B6"/><path d="M14.5 4c2.5 0 4.5 1.8 4.5 4.2 0 .6-.1 1.2-.4 1.7 1.4.7 1.9 2.1 1.6 3.6-.3 1.4-1.4 2.4-2.7 2.6-.4 1.7-1.9 2.9-3.7 2.9-.7 0-1.3-.2-1.8-.5V4.5c.6-.3 1.5-.5 2.5-.5z" fill="#EC4899"/><path d="M8 8.5c1 0 1.5.7 1.5 1.5M16 8.5c-1 0-1.5.7-1.5 1.5M7.5 13.5c1 0 1.8.5 2 1.2M16.5 13.5c-1 0-1.8.5-2 1.2" stroke="#FCE7F3" stroke-width="1.2" stroke-linecap="round"/></svg>`,
+      chest: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 3v7M12 10l-3 2M12 10l3 2" stroke="#FCA5A5" stroke-width="1.8" stroke-linecap="round"/><path d="M10 8.5C7 9 4 12.5 4 17c0 2 1.2 3 2.8 3 1.8 0 3.2-1 3.2-3V8.5z" fill="#F87171"/><path d="M14 8.5c3 .5 6 4 6 8.5 0 2-1.2 3-2.8 3-1.8 0-3.2-1-3.2-3V8.5z" fill="#EF4444"/></svg>`,
+      kidney: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M8.5 5.5C5.8 5.5 4 7.8 4 11c0 3.2 1.8 5.5 4.5 5.5 1.5 0 2.3-1 2.3-2.2 0-1-.8-1.5-.8-2.3s.8-1.3.8-2.3c0-1.2-.8-2.2-2.3-2.2z" fill="#DC2626"/><path d="M15.5 5.5c2.7 0 4.5 2.3 4.5 5.5 0 3.2-1.8 5.5-4.5 5.5-1.5 0-2.3-1-2.3-2.2 0-1 .8-1.5.8-2.3s-.8-1.3-.8-2.3c0-1.2.8-2.2 2.3-2.2z" fill="#B91C1C"/><path d="M10.5 11.5h3M12 11.5v8" stroke="#FCA5A5" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+      gastro: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M4 11.5C4 7.8 7.5 6 12.5 6c4.5 0 7.5 1.8 7.5 4.5 0 2.5-2.5 4.2-6 4.5-2.5.2-4.8 1.5-6.5 2.5C5.5 18.5 4 15.5 4 11.5z" fill="#B91C1C"/><path d="M11 14.5c1.5-.5 3.5-.5 5-1.5" stroke="#FCA5A5" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+      hormone: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 3v18" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/><path d="M12 11c-2.5-2.5-6.5-2-6.5 1.5 0 3 2.5 4.8 5.2 4.2.8-.2 1.3-.8 1.3-1.7M12 11c2.5-2.5 6.5-2 6.5 1.5 0 3-2.5 4.8-5.2 4.2-.8-.2-1.3-.8-1.3-1.7" fill="#FB7185"/></svg>`,
+      medicine: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M6 4v5a4 4 0 008 0V4M10 13v2a4 4 0 008 0v-2" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="11" r="2.2" fill="#EF4444"/></svg>`,
+      pediatrics: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="11" r="6.5" fill="#FDE68A"/><circle cx="9.8" cy="10.5" r="1" fill="#1E293B"/><circle cx="14.2" cy="10.5" r="1" fill="#1E293B"/><path d="M10 13.5c.6.8 1.3 1.1 2 1.1s1.4-.3 2-1.1" stroke="#B45309" stroke-width="1.4" stroke-linecap="round"/><path d="M12 4.5c-.8-1-2.2-.5-1.8.8" stroke="#D97706" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+      gynecology: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9.5" r="5" stroke="#F472B6" stroke-width="2.2"/><path d="M12 14.5v6M9.5 18h5" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+      surgery: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 9.5-4-1.3-7-5-7-9.5V6l7-3z" fill="#60A5FA"/><path d="M12 8v6M9 11h6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg>`,
+      ent: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M6.5 10a5.5 5.5 0 0111 0c0 3.5-2.5 5-3.5 7-.6 1.2-1.5 2-2.8 2a2.2 2.2 0 01-2.2-2.2" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/><path d="M10 10a2 2 0 014 0c0 1.2-.8 2-1.5 3" stroke="#FDE68A" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+      hematology: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 3.5C12 3.5 6.5 10 6.5 14.2a5.5 5.5 0 0011 0C17.5 10 12 3.5 12 3.5z" fill="#EF4444"/><path d="M9.5 14.5a2.5 2.5 0 002 2.4" stroke="#FECACA" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+      oncology: `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none"><path d="M12 4c-2.8 0-4.5 2-4.5 4.2 0 2.8 4.5 6.8 8 11.8M12 4c2.8 0 4.5 2 4.5 4.2 0 2.8-4.5 6.8-8 11.8" stroke="#C084FC" stroke-width="2.2" stroke-linecap="round"/></svg>`
+    };
+
     const departments = [
-      { id: "all", label: "সকল বিভাগ (38)" },
-      { id: "medicine", label: "মেডিসিন (6)" },
-      { id: "cardiology", label: "হৃদরোগ (3)" },
-      { id: "pediatrics", label: "শিশু ও নবজাতক (4)" },
-      { id: "neurology", label: "নিউরোমেডিসিন (3)" },
-      { id: "kidney", label: "কিডনি (4)" },
-      { id: "gynecology", label: "গাইনী (4)" },
-      { id: "surgery", label: "সার্জারি (4)" },
-      { id: "chest", label: "বক্ষব্যাধি (2)" },
-      { id: "gastro", label: "লিভার ও গ্যাস্ট্রো (2)" },
-      { id: "hormone", label: "হরমোন ও ডায়াবেটিস (2)" },
-      { id: "ent", label: "নাক, কান, গলা (2)" },
-      { id: "hematology", label: "রক্ত রোগ (1)" },
-      { id: "oncology", label: "ক্যান্সার (1)" }
+      { id: "all", label: "সকল বিভাগ" },
+      { id: "cardiology", label: "হৃদরোগ" },
+      { id: "neurology", label: "নিউরোমেডিসিন" },
+      { id: "medicine", label: "মেডিসিন" },
+      { id: "pediatrics", label: "শিশু ও নবজাতক" },
+      { id: "kidney", label: "কিডনি" },
+      { id: "chest", label: "বক্ষব্যাধি" },
+      { id: "gastro", label: "লিভার ও গ্যাস্ট্রো" },
+      { id: "hormone", label: "হরমোন ও থাইরয়েড" },
+      { id: "gynecology", label: "গাইনী ও প্রসূতি" },
+      { id: "surgery", label: "সার্জারি" },
+      { id: "ent", label: "নাক, কান, গলা" },
+      { id: "hematology", label: "রক্ত রোগ" },
+      { id: "oncology", label: "ক্যান্সার" }
     ];
 
-    let activeDept = "all";
-
-    function renderFilters() {
-      const container = document.getElementById("dept-filters");
-      container.innerHTML = departments.map(d => `
-        <button onclick="setDept('${d.id}')" class="dept-pill px-3.5 py-1.5 rounded-lg text-xs font-semibold border ${activeDept === d.id ? 'active' : 'bg-white text-slate-700 border-slate-300 hover:border-[#0D3268]'}">
-          ${d.label}
-        </button>
-      `).join("");
-    }
-
-    function setDept(id) {
-      activeDept = id;
-      renderFilters();
-      renderDoctors();
-    }
-
-    function resetFilter() {
-      activeDept = "all";
-      document.getElementById("doctor-search").value = "";
-      renderFilters();
-      renderDoctors();
-    }
-
-    const maleDoctorSvg = `
-      <svg class="w-12 h-12 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="64" height="64" rx="16" fill="#E8F0FA"/>
-        <circle cx="32" cy="24" r="10.5" fill="#1E3A5F"/>
-        <path d="M22.5 23.5C22.5 18 26.5 13.5 32 13.5C37.5 13.5 41.5 18 41.5 23.5V25C41.5 30.2 37.2 34.5 32 34.5C26.8 34.5 22.5 30.2 22.5 25V23.5Z" fill="#F2C9A5"/>
-        <path d="M22 22C22.5 16.5 26.8 13 32 13C37.2 13 41.5 16.5 42 22C40 19.2 36.5 18 32 18C27.5 18 24 19.2 22 22Z" fill="#1E293B"/>
-        <path d="M13 58C13 47 20.5 40 32 40C43.5 40 51 47 51 58V64H13V58Z" fill="#FFFFFF"/>
-        <path d="M26 40.5L32 48L38 40.5" fill="#0D3268"/>
-        <path d="M26 40.5L32 51L38 40.5" stroke="#0D3268" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M23 43V50C23 53.5 25.8 56 29 56" stroke="#D9222A" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="29.5" cy="56" r="2.2" fill="#D9222A"/>
-        <path d="M41 43V49C41 51.5 43 53.5 45 53.5" stroke="#0D3268" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="45" cy="53.5" r="2" fill="#0D3268"/>
+    // Glossy 3D Glassmorphic Male & Female Doctor Icons (Matching Ref Images 4 & 5 in Emergency Care BD Brand Navy + Blue + Red Accent!)
+    function getMaleDoctorIcon(idx) {
+      const uid = `m${idx}`;
+      return `
+      <svg class="w-14 h-14 shrink-0 drop-shadow-[0_6px_14px_rgba(13,50,104,0.28)]" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="${uid}_bg" x1="8" y1="6" x2="72" y2="76" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1E64C8"/>
+            <stop offset="48%" stop-color="#0D3268"/>
+            <stop offset="100%" stop-color="#071936"/>
+          </linearGradient>
+          <radialGradient id="${uid}_sheen" cx="78%" cy="18%" r="55%">
+            <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#0D3268" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="${uid}_fig" x1="40" y1="16" x2="40" y2="66" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="70%" stop-color="#E6F0FF"/>
+            <stop offset="100%" stop-color="#C7DCFA"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="76" height="76" rx="20" fill="url(#${uid}_bg)" stroke="rgba(255,255,255,0.45)" stroke-width="1.6"/>
+        <rect x="2" y="2" width="76" height="76" rx="20" fill="url(#${uid}_sheen)"/>
+        <!-- Male Hair Back Silhouette -->
+        <path d="M27.5 31C27.5 21.5 32.5 16.5 40 16.5C47.5 16.5 52.5 21.5 52.5 31C52.5 32.2 51.8 33 51 33.2V28C49 25 44.5 23.5 39 24.5C34.5 25.3 31 27 29 29V33.2C28.2 33 27.5 32.2 27.5 31Z" fill="#0B2447" stroke="#FFFFFF" stroke-width="1.2"/>
+        <!-- Head & Neck -->
+        <path d="M29.2 29.5C29.2 24.5 33.8 23.8 40 23.8C46.2 23.8 50.8 24.5 50.8 29.5V34C50.8 40 46 44.8 40 44.8C34 44.8 29.2 40 29.2 34V29.5Z" fill="url(#${uid}_fig)"/>
+        <rect x="36.2" y="43" width="7.6" height="7" fill="url(#${uid}_fig)"/>
+        <!-- Shoulders & White Coat -->
+        <path d="M16 65C16.5 53.5 24 47.5 35.5 47.5H44.5C56 47.5 63.5 53.5 64 65H16Z" fill="url(#${uid}_fig)" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Tie -->
+        <path d="M38.2 50L40 48.5L41.8 50L42.5 61.5L40 64L37.5 61.5L38.2 50Z" fill="#0D3268"/>
+        <!-- Stethoscope -->
+        <path d="M32 47.5C30 51.5 28.5 54.5 28.5 58" stroke="#0D3268" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="28.5" cy="60.2" r="3" fill="#FFFFFF" stroke="#D9222A" stroke-width="2"/>
+        <path d="M48 47.5C50.5 51.5 51.5 54 51.5 56.5" stroke="#0D3268" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M48.5 61.5C47.8 58.8 49.3 56.5 51.5 56.5C53.7 56.5 55.2 58.8 54.5 61.5" stroke="#0D3268" stroke-width="2" stroke-linecap="round"/>
       </svg>`;
+    }
 
-    const femaleDoctorSvg = `
-      <svg class="w-12 h-12 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="64" height="64" rx="16" fill="#FCEEF3"/>
-        <path d="M18 27C18 17.5 24 12 32 12C40 12 46 17.5 46 27V38H18V27Z" fill="#0D3268"/>
-        <path d="M23.5 24.5C23.5 19.5 27.2 16 32 16C36.8 16 40.5 19.5 40.5 24.5V26C40.5 30.8 36.7 34.5 32 34.5C27.3 34.5 23.5 30.8 23.5 26V24.5Z" fill="#F2C9A5"/>
-        <path d="M13 58C13 47 20.5 40 32 40C43.5 40 51 47 51 58V64H13V58Z" fill="#FFFFFF"/>
-        <path d="M24 40.5C26.5 44.5 29 46.5 32 46.5C35 46.5 37.5 44.5 40 40.5" fill="#0D3268"/>
-        <path d="M23.5 43.5V50C23.5 53.5 26.2 56 29.5 56" stroke="#D9222A" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="30" cy="56" r="2.2" fill="#D9222A"/>
-        <path d="M40.5 43.5V49C40.5 51.5 42.5 53.5 44.5 53.5" stroke="#0D3268" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="44.5" cy="53.5" r="2" fill="#0D3268"/>
+    function getFemaleDoctorIcon(idx) {
+      const uid = `f${idx}`;
+      return `
+      <svg class="w-14 h-14 shrink-0 drop-shadow-[0_6px_14px_rgba(13,50,104,0.28)]" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="${uid}_bg" x1="8" y1="6" x2="72" y2="76" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#2563EB"/>
+            <stop offset="52%" stop-color="#0D3268"/>
+            <stop offset="100%" stop-color="#1E1B4B"/>
+          </linearGradient>
+          <radialGradient id="${uid}_sheen" cx="80%" cy="20%" r="55%">
+            <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.42"/>
+            <stop offset="100%" stop-color="#0D3268" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="${uid}_fig" x1="40" y1="16" x2="40" y2="66" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="72%" stop-color="#F0F5FF"/>
+            <stop offset="100%" stop-color="#D8E6FB"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="76" height="76" rx="20" fill="url(#${uid}_bg)" stroke="rgba(255,255,255,0.45)" stroke-width="1.6"/>
+        <rect x="2" y="2" width="76" height="76" rx="20" fill="url(#${uid}_sheen)"/>
+        <!-- Female Bob Hair / Modest Frame Silhouette (Like Ref Image 4) -->
+        <path d="M26 30C26 20.5 32 16 40 16C48 16 54 20.5 54 30V41.5C54 42.5 53 43.2 51.8 43.2H28.2C27 43.2 26 42.5 26 41.5V30Z" fill="#0B2447" stroke="#FFFFFF" stroke-width="1.3"/>
+        <!-- Face & Neck -->
+        <path d="M29.8 33.5C33.5 32.5 39 30 43.5 25.8C46.5 28.5 49.2 30.8 50.2 33.5C50.2 39.2 45.6 43.8 40 43.8C34.4 43.8 29.8 39.2 29.8 33.5Z" fill="url(#${uid}_fig)"/>
+        <rect x="36.5" y="42.5" width="7" height="7" fill="url(#${uid}_fig)"/>
+        <!-- Shoulders & White Coat -->
+        <path d="M17 65C17.8 53.8 25 48 35.5 48H44.5C55 48 62.2 53.8 63 65H17Z" fill="url(#${uid}_fig)" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Subtle V-Neckline -->
+        <path d="M35.5 48L40 54.5L44.5 48" stroke="#0D3268" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+        <!-- Stethoscope (Like Ref Image 4) -->
+        <path d="M33.5 48.2C31.5 51.5 29.5 54.5 29.5 58" stroke="#0D3268" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="29.5" cy="60.2" r="2.8" fill="#FFFFFF" stroke="#D9222A" stroke-width="1.9"/>
+        <path d="M46.5 48.2C48.5 51.2 50 53.8 50.2 56.8" stroke="#0D3268" stroke-width="2.1" stroke-linecap="round"/>
+        <circle cx="50.4" cy="59" r="2.4" fill="#FFFFFF" stroke="#0D3268" stroke-width="1.8"/>
       </svg>`;
+    }
 
     const femaleNames = ["জাফরিন", "ফারজানা", "আছিয়া", "আসমা-উল-হোসনা", "শারমিন", "নওশীন", "ফরিদা"];
 
@@ -711,6 +751,31 @@
         return "15+ বছর অভিজ্ঞতা";
       }
       return "10+ বছর অভিজ্ঞতা";
+    }
+
+    let activeDept = "all";
+
+    function renderFilters() {
+      const container = document.getElementById("dept-filters");
+      container.innerHTML = departments.map(d => `
+        <button onclick="setDept('${d.id}')" class="organ-pill inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs sm:text-[13px] font-semibold ${activeDept === d.id ? 'active' : ''}">
+          ${organIcons[d.id] || organIcons.all}
+          <span>${d.label}</span>
+        </button>
+      `).join("");
+    }
+
+    function setDept(id) {
+      activeDept = id;
+      renderFilters();
+      renderDoctors();
+    }
+
+    function resetFilter() {
+      activeDept = "all";
+      document.getElementById("doctor-search").value = "";
+      renderFilters();
+      renderDoctors();
     }
 
     function renderDoctors() {
@@ -733,13 +798,13 @@
       }
       empty.classList.add("hidden");
 
-      grid.innerHTML = filtered.map(doc => {
+      grid.innerHTML = filtered.map((doc, idx) => {
         const waText = encodeURIComponent(`আসসালামু আলাইকুম, আমি ${doc.name} (${doc.deptName})-এর সিরিয়াল ও চেম্বারের সময় জানতে চাই।`);
         const waLink = `https://wa.me/8801716788301?text=${waText}`;
-        const avatarSvg = isFemaleDoctor(doc.name) ? femaleDoctorSvg : maleDoctorSvg;
+        const avatarSvg = isFemaleDoctor(doc.name) ? getFemaleDoctorIcon(idx) : getMaleDoctorIcon(idx);
         const expLabel = getExperienceLabel(doc);
         return `
-          <article class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-[#0D3268]/40 hover:shadow-lg transition-all duration-200 flex flex-col justify-between">
+          <article class="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-xs hover:border-[#0D3268]/40 hover:shadow-lg transition-all duration-200 flex flex-col justify-between">
             <div>
               <!-- Header Row: Specialty Pill + Years of Experience -->
               <div class="flex items-center justify-between gap-2 pb-3 mb-3.5 border-b border-slate-100">
@@ -751,15 +816,10 @@
                 </span>
               </div>
 
-              <!-- Gender-Based Doctor Portrait Icon + Identity -->
+              <!-- 3D Glassmorphic Branded Doctor Avatar + Identity -->
               <div class="flex items-start gap-3.5 mb-3">
-                <div class="relative shrink-0">
-                  ${avatarSvg}
-                  <span title="Verified Specialist" class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-[#0D3268] text-white border-2 border-white flex items-center justify-center">
-                    <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  </span>
-                </div>
-                <div class="min-w-0">
+                ${avatarSvg}
+                <div class="min-w-0 pt-0.5">
                   <h2 class="text-base font-bold text-slate-900 leading-snug mb-0.5">${doc.name}</h2>
                   <p class="text-xs font-semibold text-[#0D3268] leading-snug">${doc.role}</p>
                 </div>
