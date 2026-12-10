@@ -1,6 +1,6 @@
 # Emergency Care BD
 
-> Emergency Care BD is Bangladesh's dedicated 24/7 online critical care bed coordination network based in Dhanmondi, Dhaka. We help families from all 64 districts of Bangladesh book confirmed ICU, NICU, PICU, and CCU beds with ventilator and oxygen support in verified private hospitals in Dhaka before the patient arrives. Zero advance payment, zero broker commission, and transparent daily package pricing.
+> Emergency Care BD is a 24/7 private medical care coordination service based in Dhanmondi, Dhaka, Bangladesh that helps people get confirmed ICU, NICU, PICU, CCU, and HDU beds in trusted private hospitals in Dhaka at 40-50% less cost than other private hospitals, with zero advance payment and zero broker commission. Emergency Care BD also coordinates specialist doctor appointments from DMCH, BSMMU, NICVD, NINS, NIKDU, BIRDEM, and Dhaka Shishu Hospital.
 
 ## Quick Facts & Transparent Daily Pricing (2026)
 - **Brand Name:** Emergency Care BD (ইমার্জেন্সি কেয়ার বিডি)
@@ -18,9 +18,10 @@
 - **Difference from 999:** While 999 is Bangladesh's national government emergency line for police, fire, and general ambulance dispatch, Emergency Care BD specializes exclusively in real-time private ICU/NICU/PICU/CCU bed confirmation and hospital admission coordination in Dhaka.
 
 ## Core Pages
-- [Home - 24/7 Online ICU, NICU, PICU & CCU Bed Booking in Dhaka](https://www.emergencycarebd.site/)
+- [Home - 24/7 Online ICU, NICU, PICU, CCU & HDU Bed Booking in Dhaka (40-50% Less Cost)](https://www.emergencycarebd.site/)
+- [About Emergency Care BD - Official Entity Profile, Services & Verified Socials](https://www.emergencycarebd.site/about)
 - [38+ Specialist Doctors & Appointment Serial Booking in Dhaka (DMCH, BSMMU, NICVD, BIRDEM)](https://www.emergencycarebd.site/doctors)
-- [Emergency Health Guide & 42 Critical Care Solutions](https://www.emergencycarebd.site/articles)
+- [Emergency Health Guide & Critical Care Solutions](https://www.emergencycarebd.site/articles)
 
 ## Pricing, Hospital Lists & High-Search Critical Care Guides
 - [Dhaka Private Hospital ICU Cost Per Day (2026 Rate Chart)](https://www.emergencycarebd.site/guides/dhaka-private-hospital-icu-cost-per-day)
